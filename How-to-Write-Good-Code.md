@@ -4,19 +4,24 @@ Please adhere to this resource for the codestyle:
 [Official PEP-8 Style Guide](https://peps.python.org/pep-0008/)
 
 # Examples
+
 ## Imports
 
 - Jupyter Notebook: All imports in first cell
 - Python script: All imports in first line
 > - Absolute imports are recommended 
 
+
 `
 from API import get_data
 `
 
 ## Functions
+
 ### Helper functions
+
 - Functions which should not be used outside the module scope
+
 `
 def _save_to_json(data, filename) -> None:
     """
