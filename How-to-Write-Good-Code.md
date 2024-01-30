@@ -12,9 +12,9 @@ Please adhere to this resource for the codestyle:
 > - Absolute imports are recommended 
 
 
-`python
+```python 
 from API import get_data
-`
+```
 
 ## Functions
 
@@ -22,7 +22,7 @@ from API import get_data
 
 - Functions which should not be used outside the module scope
 
-`
+```python
 def _save_to_json(data, filename) -> None:
     """
     This function saves data to a JSON file.
@@ -32,12 +32,12 @@ def _save_to_json(data, filename) -> None:
     """
     with open(f"Data/{filename}", 'w', encoding='utf-8') as f:
         json.dump(data, f, ensure_ascii=False, indent=4)
-`
+```
 
 ### Functions
 - Documented by docstrings
 
-`
+```python
 def get_user_repo(username: str) -> bool:
     """
     This function gets the user's repository data from the GitHub API.
@@ -58,4 +58,4 @@ def get_user_repo(username: str) -> bool:
             }
             repos_data.append(repo_info)
         return True
-`
+```
