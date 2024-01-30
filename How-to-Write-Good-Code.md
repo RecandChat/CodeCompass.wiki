@@ -34,8 +34,9 @@ def _save_to_json(data, filename) -> None:
         json.dump(data, f, ensure_ascii=False, indent=4)
 `
 
-### ## Functions
+### Functions
 - Documented by docstrings
+
 `
 def get_user_repo(username: str) -> bool:
     """
