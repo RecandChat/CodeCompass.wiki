@@ -21,6 +21,7 @@ from API import get_data
 ### Helper functions
 
 - Functions which should not be used outside the module scope
+- Characterised by an underscore as the beginning of the function name
 
 ```python
 def _save_to_json(data, filename) -> None:
