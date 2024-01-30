@@ -12,7 +12,7 @@ Please adhere to this resource for the codestyle:
 > - Absolute imports are recommended 
 
 
-`
+`python
 from API import get_data
 `
 
