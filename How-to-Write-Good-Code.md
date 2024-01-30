@@ -37,7 +37,6 @@ def _save_to_json(data, filename) -> None:
 
 ### Functions
 - Documented by docstrings
-
 ```python
 def get_user_repo(username: str) -> bool:
     """
@@ -59,4 +58,13 @@ def get_user_repo(username: str) -> bool:
             }
             repos_data.append(repo_info)
         return True
+```
+- Use of inline comments should be separated by at least two spaces from the code statement, and they should not be used to point out the obvious
+
+```python
+# Don't do this
+x = x + 1    # Increment x
+
+# Do this
+x = x + 1    # Compensate for border
 ```
