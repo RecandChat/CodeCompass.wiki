@@ -10,12 +10,15 @@ Please adhere to this resource for the codestyle:
 - Python script: All imports in first line
 > - Absolute imports are recommended 
 
-``
+`
+from API import get_data
+`
 
 ## Functions
 ### Helper functions
 - Functions which should not be used outside the module scope
-`def _save_to_json(data, filename) -> None:
+`
+def _save_to_json(data, filename) -> None:
     """
     This function saves data to a JSON file.
     :param data: The data to be saved.
@@ -23,11 +26,13 @@ Please adhere to this resource for the codestyle:
     :return: True if the data was successfully saved, False if not.
     """
     with open(f"Data/{filename}", 'w', encoding='utf-8') as f:
-        json.dump(data, f, ensure_ascii=False, indent=4)`
+        json.dump(data, f, ensure_ascii=False, indent=4)
+`
 
 ### ## Functions
 - Documented by docstrings
-`def get_user_repo(username: str) -> bool:
+`
+def get_user_repo(username: str) -> bool:
     """
     This function gets the user's repository data from the GitHub API.
     :param username: The username of the user.
@@ -46,4 +51,5 @@ Please adhere to this resource for the codestyle:
                 'name': repo['name'],
             }
             repos_data.append(repo_info)
-        return True`
+        return True
+`
