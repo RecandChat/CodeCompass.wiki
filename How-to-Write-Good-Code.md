@@ -1,7 +1,7 @@
 # PEP-8
 Please adhere to this resource for the codestyle:
 
-[https://peps.python.org/pep-0008/](Official PEP-8 Style Guide)
+[Official PEP-8 Style Guide](https://peps.python.org/pep-0008/)
 
 # Imports
 
